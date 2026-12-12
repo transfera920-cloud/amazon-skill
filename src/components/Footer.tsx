@@ -3,7 +3,7 @@ import { Compass } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-[#080b11] text-slate-400 py-10 sm:py-12 border-t border-slate-800">
+    <footer className="bg-[#080b11] text-slate-400 py-10 sm:py-6 border-t border-slate-800">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center space-x-3">

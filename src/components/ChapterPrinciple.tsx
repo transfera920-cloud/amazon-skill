@@ -3,7 +3,7 @@ import { Eye, Activity, Shield } from 'lucide-react';
 
 export const ChapterPrinciple: React.FC = () => {
   return (
-    <section id="core" className="py-20 sm:py-24 bg-[#0d121c] border-b border-slate-800/80">
+    <section id="core" className="py-20 sm:py-8 bg-[#0d121c] border-b border-slate-800/80">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Eyebrow / Label */}
         <div className="text-xs font-mono tracking-widest text-emerald-400 uppercase mb-3">
@@ -16,7 +16,7 @@ export const ChapterPrinciple: React.FC = () => {
         </h2>
 
         {/* Core Concepts */}
-        <div className="bg-[#131924] border border-slate-800 rounded-xl p-6 sm:p-8 mb-12 shadow-sm">
+        <div className="bg-[#131924] border border-slate-800 rounded-xl p-6 sm:p-8 mb-6 shadow-sm">
           <p className="text-lg sm:text-xl text-slate-200 leading-relaxed mb-4">
             裝備可以準備，路線可以查閱；但真正把人帶回山下的，是體能、技巧與判斷能力之間的平衡。
           </p>

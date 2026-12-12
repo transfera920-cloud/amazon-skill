@@ -3,7 +3,7 @@ import { ArrowUp, ShieldCheck } from 'lucide-react';
 
 export const Conclusion: React.FC = () => {
   return (
-    <section className="py-24 sm:py-32 bg-gradient-to-b from-[#0a0e16] to-[#0d131e] border-b border-slate-800 text-center relative overflow-hidden">
+    <section className="py-8 sm:py-32 bg-gradient-to-b from-[#0a0e16] to-[#0d131e] border-b border-slate-800 text-center relative overflow-hidden">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="w-12 h-12 rounded-full bg-amber-950/60 border border-amber-500/40 flex items-center justify-center text-amber-400 mx-auto mb-8">
           <ShieldCheck className="w-6 h-6" />

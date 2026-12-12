@@ -4,7 +4,7 @@ import { ShieldAlert, ArrowRight } from 'lucide-react';
 
 export const TrainingFlow: React.FC = () => {
   return (
-    <section id="training-flow" className="py-20 sm:py-24 bg-[#0d121c] border-b border-slate-800/80">
+    <section id="training-flow" className="py-20 sm:py-8 bg-[#0d121c] border-b border-slate-800/80">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-xs font-mono tracking-widest text-emerald-400 uppercase mb-3">
           TRAINING FLOW
@@ -14,12 +14,12 @@ export const TrainingFlow: React.FC = () => {
         <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight leading-tight mb-4">
           體能訓練，沿著一條可回頭檢視的路走。
         </h2>
-        <p className="text-base sm:text-lg text-slate-400 max-w-2xl mb-12">
+        <p className="text-base sm:text-lg text-slate-400 max-w-2xl mb-6">
           循序漸進的五階進程，讓身體逐步適應山徑負荷，每一次推進都能回到前一步檢核。
         </p>
 
         {/* Flow visual steps */}
-        <div className="grid grid-cols-1 md:grid-cols-5 gap-4 mb-12 relative">
+        <div className="grid grid-cols-1 md:grid-cols-5 gap-4 mb-6 relative">
           {TRAINING_FLOW_STEPS.map((step, index) => (
             <div
               key={step.step}

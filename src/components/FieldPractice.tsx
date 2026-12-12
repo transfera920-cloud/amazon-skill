@@ -3,7 +3,7 @@ import { RefreshCw } from 'lucide-react';
 
 export const FieldPractice: React.FC = () => {
   return (
-    <section className="py-16 sm:py-20 bg-[#0a0e16] border-b border-slate-800/80">
+    <section className="py-8 sm:py-20 bg-[#0a0e16] border-b border-slate-800/80">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-xs font-mono tracking-widest text-emerald-400 uppercase mb-3">
           FIELD PRACTICE

@@ -4,7 +4,7 @@ import { ShieldCheck } from 'lucide-react';
 
 export const AbilityMap: React.FC = () => {
   return (
-    <section id="ability-map" className="py-20 sm:py-24 bg-[#0a0e16] border-b border-slate-800/80">
+    <section id="ability-map" className="py-20 sm:py-8 bg-[#0a0e16] border-b border-slate-800/80">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-xs font-mono tracking-widest text-emerald-400 uppercase mb-3">
           ABILITY MAP
@@ -14,12 +14,12 @@ export const AbilityMap: React.FC = () => {
         <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight leading-tight mb-4">
           登山能力，從五個面向一起看。
         </h2>
-        <p className="text-base sm:text-lg text-slate-400 max-w-2xl mb-12">
+        <p className="text-base sm:text-lg text-slate-400 max-w-2xl mb-6">
           登山能力並非單一的體力數據，而是五個緊密牽連的維度；任何一項的不足，都可能在長途或惡劣天氣下放大風險。
         </p>
 
         {/* Five Abilities Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-6">
           {FIVE_ABILITIES.map((item) => (
             <div
               key={item.id}

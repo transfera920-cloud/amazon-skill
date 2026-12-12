@@ -44,7 +44,7 @@ export const FieldGuide: React.FC = () => {
   };
 
   return (
-    <section id="field-guide" className="py-20 sm:py-24 bg-[#0a0e16] border-b border-slate-800/80">
+    <section id="field-guide" className="py-20 sm:py-8 bg-[#0a0e16] border-b border-slate-800/80">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-xs font-mono tracking-widest text-emerald-400 uppercase mb-3">
           FIELD GUIDE · TEN MODULES

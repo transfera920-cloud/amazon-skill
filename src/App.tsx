@@ -11,6 +11,7 @@ import { TeamRhythm } from './components/TeamRhythm';
 import { FieldGuide } from './components/FieldGuide';
 import { Conclusion } from './components/Conclusion';
 import { Footer } from './components/Footer';
+import { SummaryField, FaqAuthor } from './components/UpgradeSections';
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
       <Navbar />
       <main id="main-content">
         <Hero />
+        <SummaryField />
         <ChapterPrinciple />
         <AbilityMap />
         <SelfCheck />
@@ -26,6 +28,7 @@ export default function App() {
         <WalkingTechnique />
         <TeamRhythm />
         <FieldGuide />
+        <FaqAuthor />
         <Conclusion />
       </main>
       <Footer />
