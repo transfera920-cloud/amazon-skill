@@ -18,7 +18,7 @@ export const Hero: React.FC = () => {
 
         {/* Subtitle */}
         <p className="text-xl sm:text-2xl text-slate-300 leading-relaxed max-w-3xl mb-10 font-normal">
-          從體能訓練、步行技巧，
+          登山技巧怎麼練、爬山體力怎麼練？從登山體能訓練、步行技巧，
           <br className="hidden sm:inline" />
           到高山環境適應，提升登山安全能力。
         </p>
