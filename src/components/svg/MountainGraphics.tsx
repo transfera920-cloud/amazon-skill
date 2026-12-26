@@ -219,12 +219,12 @@ export const TeamRhythmSvg: React.FC<{ className?: string }> = ({ className }) =
     <path d="M210 70 L100 70" stroke="#10b981" strokeWidth="1.5" strokeDasharray="4 4" />
     <text x="155" y="62" fill="#10b981" fontSize="10" textAnchor="middle">照應緩衝</text>
 
-    {/* Station 4: Sweeper */}
+    {/* Station 4: Whole-team care */}
     <g transform="translate(50, 50)">
       <circle cx="20" cy="20" r="16" fill="#064e3b" stroke="#34d399" strokeWidth="2" />
-      <text x="20" y="24" fill="#6ee7b7" fontSize="11" fontWeight="bold" textAnchor="middle">壓</text>
-      <text x="20" y="55" fill="#f1f5f9" fontSize="12" fontWeight="600" textAnchor="middle">壓隊照應</text>
-      <text x="20" y="70" fill="#94a3b8" fontSize="10" textAnchor="middle">後方間距掌控</text>
+      <text x="20" y="24" fill="#6ee7b7" fontSize="11" fontWeight="bold" textAnchor="middle">全</text>
+      <text x="20" y="55" fill="#f1f5f9" fontSize="12" fontWeight="600" textAnchor="middle">全隊照應</text>
+      <text x="20" y="70" fill="#94a3b8" fontSize="10" textAnchor="middle">領隊掌握全隊</text>
     </g>
   </svg>
 );

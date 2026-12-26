@@ -76,6 +76,10 @@ export const TeamRhythm: React.FC = () => {
           <p className="text-sm sm:text-base text-slate-300 font-normal leading-relaxed">
             {TEAM_RHYTHM_NOTE}
           </p>
+          <p className="text-sm text-slate-400 leading-relaxed mt-2">
+            全隊以最弱隊員為基準、速度差太多必須拆隊專人陪同；隊伍管理與領隊決策的完整分工，見
+            <a className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2" href="/chapter08/">登山隊伍管理</a>。
+          </p>
         </div>
       </div>
     </section>

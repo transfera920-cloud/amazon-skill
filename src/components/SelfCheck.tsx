@@ -72,6 +72,7 @@ export const SelfCheck: React.FC = () => {
   const total =
     scores.fitness + scores.experience + scores.technique + scores.mental + scores.gear;
   const average = (total / 5).toFixed(1);
+  const weakest = DIMENSIONS.reduce((a, b) => (scores[a.key] <= scores[b.key] ? a : b));
 
   // Radar Chart Mathematics
   // 5 dimensions arranged clockwise starting at top (-90 deg):
@@ -139,7 +140,7 @@ export const SelfCheck: React.FC = () => {
             依照你最近三次相近條件的行程，為每個面向選擇 1–5 分。
           </p>
           <p className="text-sm sm:text-base text-slate-400 leading-relaxed">
-            這不是登山許可或醫療判斷，而是一個把路線選擇拉回當下能力的起點。
+            這不是登山許可或醫療判斷，也不會依分數自動判定你能走哪條路線。畫面初始分數只是示範起點，不是你的分數；請依最近三次相近條件行程自行調整。看結果先看最弱項——平均分再高，也不能抵銷最弱環節；選路線還要對照距離、爬升、宿點海拔、撤退點與一個月運動統計。
           </p>
           <div className="mt-4 pt-3 border-t border-slate-800 flex flex-wrap gap-4 text-xs font-mono text-slate-400">
             <span className="flex items-center gap-1.5">
@@ -167,10 +168,10 @@ export const SelfCheck: React.FC = () => {
                 type="button"
                 onClick={handleReset}
                 className="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-amber-400 transition-colors focus:outline-none focus:ring-1 focus:ring-amber-500 rounded px-2 py-1"
-                aria-label="重設為預設自評分數"
+                aria-label="回到示範分數"
               >
                 <RotateCcw className="w-3.5 h-3.5" />
-                <span>重設預設值</span>
+                <span>回到示範值</span>
               </button>
             </div>
 
@@ -333,6 +334,9 @@ export const SelfCheck: React.FC = () => {
               <div className="text-3xl sm:text-4xl font-extrabold font-mono text-amber-400 tracking-tight">
                 {average} <span className="text-lg font-normal text-slate-500">/ 5.0</span>
               </div>
+              <p className="text-xs text-amber-300 mt-2 max-w-xs">
+                先看最弱項：{weakest.name}（{scores[weakest.key]} 分）。平均分不能抵銷最弱環節，路線難度以最弱項為上限。
+              </p>
               <p className="text-xs text-slate-400 mt-2 max-w-xs">
                 {parseFloat(average) >= 3.5
                   ? '各面向運用相對均衡，仍需針對特定長下坡或惡劣天候保留充裕緩衝。'
@@ -395,7 +399,7 @@ export const SelfCheck: React.FC = () => {
           <div className="border-t border-slate-800/80 pt-4 flex items-start gap-3 text-xs sm:text-sm text-slate-400">
             <AlertCircle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
             <p>
-              建議僅供行前能力盤點；實際路線仍需依天候、路況、隊伍狀態與官方資訊調整。
+              這是自評後的保守起點示範，不是依分數自動判定的路線許可；實際路線仍需依天候、路況、隊伍狀態、高度適應與官方資訊調整。
             </p>
           </div>
         </div>

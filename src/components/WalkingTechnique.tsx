@@ -21,6 +21,10 @@ export const WalkingTechnique: React.FC = () => {
           <p className="text-base sm:text-lg leading-relaxed font-normal">
             {WALKING_TECHNIQUE_CORE}
           </p>
+          <p className="text-sm text-slate-400 leading-relaxed mt-3">
+            本章只講基本落點與控制；下坡走法、重心與暴露感的完整判讀，見
+            <a className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2" href="/chapter37/">上下坡技巧</a>專章，不在這裡重寫。
+          </p>
         </div>
 
         {/* Downhill Control Subheading & Graphic */}
